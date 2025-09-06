@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Autoclicker Personalizado
 
 Un autoclicker creado en Python con interfaz gráfica usando Tkinter.  
@@ -26,3 +27,7 @@ python auto.py
 
 
 DESARROLLADO POR BOXTERGAMERXD123
+=======
+# autoclicker
+Yo creo que no es necesario dar explicaciones 
+>>>>>>> c3d22c8300169b2875a507d46ebc2f64d820adfb
